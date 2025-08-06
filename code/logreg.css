@@ -1,0 +1,157 @@
+.mainl0 {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    height: 650px;
+    /* background-color: red; */
+
+    align-items: center;
+}
+
+.register {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    height: 450px;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    border-right: 2px solid #b6b1b196;
+
+
+}
+.register button{
+        width: 89px;
+    text-transform: uppercase;
+    font-family: "League Gothic", sans-serif;
+    height: 40px;
+    font-size: 10px;
+    font-weight: 800;
+
+    color: rgba(255, 255, 255, 0.88);
+    background-color: black;
+    text-align: center;
+}
+.allputs,
+form {
+    width: 85%;
+    outline: none;
+    gap: 10px;
+    height: 323px;
+    /* background-color: #fff; */
+    align-items: flex-start;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+.fshead h1 {
+    text-transform: uppercase;
+    font-weight: 759;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2rem;
+    color: rgb(119, 119, 119);
+
+    text-decoration: none;
+}
+
+.login {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    height: 450px;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    /* background-color: rgb(21, 204, 245); */
+}
+
+.fshead {
+    width: 84%;
+    /* justify-content: center; */
+    align-items: flex-start;
+    display: flex;
+    height: 65px;
+    /* background-color: rgb(0, 128, 19); */
+
+}
+
+label {
+    text-transform: uppercase;
+    font-weight: 759;
+    font-size: 14px;
+    text-decoration: none;
+    padding-left: 1px;
+    color: #777;
+    text-align: start;
+}
+
+input {
+    width: 80%;
+    height: 50px;
+    font-family: "League Gothic", sans-serif;
+    font-size: 15px;
+    color: #777;
+    font-weight: 700;
+}
+
+.login button {
+    width: 89px;
+    text-transform: uppercase;
+    font-family: "League Gothic", sans-serif;
+    height: 40px;
+    font-size: 10px;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.88);
+    background-color: black;
+    text-align: center;
+}
+
+@media screen and (max-width:768px) {
+    .mainl0 {
+        width: 84%;
+        display: flex;
+        ;
+        flex-direction: column;
+        gap: 5px;
+        height: auto;
+        margin: auto;
+        /* background-color: red; */
+        align-items: center;
+    }
+
+    .register {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        height: 650px;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        border-right: 0px solid;
+        gap: 16px;
+        border-bottom: 2px solid #777777d5;
+
+    }
+
+    .login {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        height: 450px;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        /* background-color: rgb(21, 204, 245); */
+    }
+
+    input {
+        height: 35px;
+        width: 80%;
+    }
+
+    .allputs {
+        gap: 15px;
+    }
+}

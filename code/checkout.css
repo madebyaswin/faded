@@ -1,0 +1,470 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Lato, sans-serif;
+    color: rgb(119, 119, 119);
+}
+
+main {
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+img {
+    max-width: 100%;
+}
+
+@media screen and (min-width:320px) {
+    .fullcheck {
+        width: 100%;
+        height: auto;
+        /* background-color: rgb(255, 251, 0); */
+    }
+
+    .imgcheck {
+        width: 100%;
+        height: auto;
+        /* background-color: orange; */
+    }
+
+    .textcheck {
+        height: 100vh;
+        margin-left: 15px;
+
+        width: 100%;
+        display: flex;
+        /* justify-content: center; */
+        gap: 16px;
+        /* background-color: #21e127; */
+        flex-direction: column;
+    }
+
+    .imgdiv {
+        width: 100%;
+        height: auto;
+        /* background-color: #fff; */
+    }
+
+    .carosal-small {
+        width: 100%;
+        height: 164px;
+        /* background-color: red; */
+    }
+
+    .dots1 {
+        width: 100%;
+        height: auto;
+        /* background-color: #075cc3; */
+    }
+
+    .dots2 {
+        width: 100%;
+        height: auto;
+        /* background-color: #075cc3; */
+    }
+
+    .dots3 {
+        width: 100%;
+        height: auto;
+        /* background-color: #075cc3; */
+    }
+
+    .dots4 {
+        width: 100%;
+        display: flex;
+
+        height: auto;
+        /* background-color: #075cc3; */
+    }
+
+
+
+    .dots6 {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        /* background-color: #075cc3; */
+    }
+
+    .rt {
+        width: 80px;
+        height: 40px;
+    }
+}
+
+@media screen and (min-width:1024px) {
+    .fullcheck {
+        width: 100%;
+        height: auto;
+        display: flex;
+        /* background-color: rgb(255, 251, 0); */
+    }
+
+    .imgdiv  {
+    width: 82%;
+        height: auto;
+  
+    }
+
+    .w-100 {
+        width: 82% ;
+    }
+
+
+.dots1 h1 {
+    font-size: 32px;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
+
+.dots4 {
+    width: 100%;
+    justify-content: start;
+    gap: 21px;
+    display: flex;
+    height: auto;
+
+}
+.textcheck{
+    justify-content: center;
+}
+
+}
+
+.dots1 h1 {
+    font-size: 23px;
+    font-weight: bolder;
+    text-transform: uppercase;
+
+}
+
+.dots2 p {
+    font-size: 1.5em;
+    font-weight: bolder;
+    margin: 0.5em 0px;
+
+}
+
+.dots3 p {
+    font-size: 16px;
+    font-weight: lighter;
+    margin: 0.5em 0px;
+    color: rgb(119, 119, 119);
+
+}
+
+.dots4 p {
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: bolder;
+    margin: 0.5em 0px;
+
+}
+
+.quantity-box button {
+    padding: 6px;
+    width: 40px;
+    border: none;
+    background: #f0f0f0;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.quantity-box input {
+    width: 50px;
+    text-align: center;
+    border: none;
+    font-size: 16px;
+}
+
+.quantity-box {
+    display: flex;
+    border: 1px solid #ccc;
+}
+
+.add-cart-btn {
+    padding: 10px 20px;
+    background: #bbb;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.buy-btn {
+    padding: 10px 20px;
+    background: #918f8f;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.dots4 select {
+    width: 207px;
+    display: flex;
+    height: auto;
+    background-color: #ffffff;
+}
+
+
+@media screen and (min-width:1504px) {
+    .imgdiv  {
+        width: 80%;
+        height: auto;
+    }
+    .textcheck{
+    justify-content: center;
+}
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Lato, sans-serif;
+    color: rgb(119, 119, 119);
+}
+
+main {
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+img {
+    max-width: 100%;
+}
+
+@media screen and (min-width:320px) {
+    .fullcheck {
+        width: 100%;
+        height: auto;
+        /* background-color: rgb(255, 251, 0); */
+    }
+
+    .imgcheck {
+        width: 100%;
+        height: auto;
+        /* background-color: orange; */
+    }
+
+    .textcheck {
+        height: 100vh;
+        margin-left: 15px;
+
+        width: 100%;
+        display: flex;
+        /* justify-content: center; */
+        gap: 16px;
+        /* background-color: #21e127; */
+        flex-direction: column;
+    }
+
+    .imgdiv {
+        width: 100%;
+        height: auto;
+        /* background-color: #fff; */
+    }
+
+    .carosal-small {
+        width: 100%;
+        height: 164px;
+        /* background-color: red; */
+    }
+
+    .dots1 {
+        width: 100%;
+        height: auto;
+        /* background-color: #075cc3; */
+    }
+
+    .dots2 {
+        width: 100%;
+        height: auto;
+        /* background-color: #075cc3; */
+    }
+
+    .dots3 {
+        width: 100%;
+        height: auto;
+        /* background-color: #075cc3; */
+    }
+
+    .dots4 {
+        width: 100%;
+        display: flex;
+
+        height: auto;
+        /* background-color: #075cc3; */
+    }
+
+
+
+    .dots6 {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        /* background-color: #075cc3; */
+    }
+
+    .rt {
+        width: 80px;
+        height: 40px;
+    }
+}
+
+@media screen and (min-width:1024px) {
+    .fullcheck {
+        width: 100%;
+        height: auto;
+        display: flex;
+        /* background-color: rgb(255, 251, 0); */
+    }
+
+    .imgdiv  {
+    width: 82%;
+        height: auto;
+  
+    }
+
+    .w-100 {
+        width: 82% ;
+    }
+
+
+.dots1 h1 {
+    font-size: 32px;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
+
+.dots4 {
+    width: 100%;
+    justify-content: start;
+    gap: 21px;
+    display: flex;
+    height: auto;
+
+}
+.textcheck{
+    justify-content: center;
+}
+
+}
+
+.dots1 h1 {
+    font-size: 23px;
+    font-weight: bolder;
+    text-transform: uppercase;
+
+}
+
+.dots2 p {
+    font-size: 1.5em;
+    font-weight: bolder;
+    margin: 0.5em 0px;
+
+}
+
+.dots3 p {
+    font-size: 16px;
+    font-weight: lighter;
+    margin: 0.5em 0px;
+    color: rgb(119, 119, 119);
+
+}
+
+.dots4 p {
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: bolder;
+    margin: 0.5em 0px;
+
+}
+
+.quantity-box button {
+    padding: 6px;
+    width: 40px;
+    border: none;
+    background: #f0f0f0;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.quantity-box input {
+    width: 50px;
+    text-align: center;
+    border: none;
+    font-size: 16px;
+}
+
+.quantity-box {
+    display: flex;
+    border: 1px solid #ccc;
+}
+
+.add-cart-btn {
+    padding: 10px 20px;
+    background: #bbb;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.buy-btn {
+    padding: 10px 20px;
+    background: #918f8f;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.dots4 select {
+    width: 207px;
+    display: flex;
+    height: auto;
+    background-color: #ffffff;
+}
+
+
+@media screen and (min-width:1504px) {
+    .imgdiv  {
+        width: 80%;
+        height: auto;
+    }
+    .textcheck{
+    justify-content: center;
+}
+.dots1 h1 {
+    font-size: 41px;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
+}
+
+
+#message{
+padding: 10px 20px;
+    background: #479b47;
+    color: white;
+    font-weight: bold;
+    position: fixed;
+    right: 269px;
+    display: none;
+    top: 72px;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
